@@ -21,7 +21,7 @@ const cookiesOptions ={
 
 //login
 //logout
-//signup
+//signup 
 //profile
 export const signup = async(req,res)=>{
      try{
@@ -99,7 +99,7 @@ export const login = async(req,res)=>{
 
            //match the password
            const isMatch = await bcrypt.compare(password,existinguser.password);
-           if(!match){
+           if(!isMatch){
             return res.status(401).json({message:"invalid credentials"})
            }
 
